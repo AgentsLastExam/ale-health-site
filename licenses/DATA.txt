@@ -1,0 +1,9 @@
+Data and imagery in assets/ and in the page
+
+- Earth day, night lights and clouds: NASA Blue Marble and Black Marble imagery (public domain), via three-globe.
+- Land and coastlines: Natural Earth (public domain); OpenStreetMap land polygons, (c) OpenStreetMap contributors, ODbL 1.0, via geo-maps.
+- Anatomy: BodyParts3D (c) The Database Center for Life Science, CC BY 4.0, via open-anatomy-3d (CC BY 4.0); rendered and modified.
+- Oxacillin conformer: generated with RDKit.
+- Towns, roads, the outbreak, the trial, the patient, the hospital data, the PM2.5 field, the winds and the dosing are simulated
+  or illustrative. The only real figures are the cited global ones on the planet's cards (WHO 2022; State of Global Air 2024, GBD 2021).
+The credits also appear in the Taxonomy page's panel and in the footer of Home and Team.
